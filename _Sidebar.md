@@ -1,6 +1,4 @@
-[Homepage](https://github.com/Srajdax/free5gc-cli/wiki)
-
-Modules
+### Modules
 
 - [Subscriber Module](https://github.com/Srajdax/free5gc-cli/wiki/Subscriber-Module)
 - [gNB Module](https://github.com/Srajdax/free5gc-cli/wiki/gNB-Module)
