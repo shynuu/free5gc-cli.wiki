@@ -1,6 +1,6 @@
 # Welcome to Freecli Wiki
 
-Freecli is an interactive cli utility to manage and test free5gc. It currently includes the following modules:
+Freecli is an interactive cli utility to manage and test free5gc. It provides auto-completion and currently includes the following modules:
 
 - Subscriber: manage the subscriber of free5gc.
 - 5G gNB: emulate a 5G gNB.
