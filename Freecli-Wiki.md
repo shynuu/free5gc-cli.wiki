@@ -1,5 +1,3 @@
-# Freecli Wiki
-
 Freecli is an interactive cli utility to manage free5gc. It currently includes the following modules:
 
 - Subscriber: manage the subscriber of free5gc in a fashion way
