@@ -12,7 +12,7 @@ It has 1 configuration file: gnb.yaml which holds all the necessary information 
 
 You can reload the module configuration files with the command `gnb# configuration reload`
 
-## Procedures implemented
+## 3GPP Procedures implemented
 
 The following 3GPP 5G procedures are currently implemented:
 
