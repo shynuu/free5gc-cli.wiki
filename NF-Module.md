@@ -1,5 +1,3 @@
-**UNDER DEVELOPEMENT**
-
 This module is used to manage the CN Network Functions and also interact with the database
 
 - [Requirements](#requirements)
@@ -8,6 +6,7 @@ This module is used to manage the CN Network Functions and also interact with th
   - [Database](#database)
     - [Drop a specific collection of the database](#drop-a-specific-collection-of-the-database)
     - [Flush all the collections of the database](#flush-all-the-collections-of-the-database)
+  - [Network Functions - **UNDER DEVELOPEMENT**](#network-functions---under-developement)
 
 ## Requirements
 
@@ -52,3 +51,5 @@ network-function# database drop-collection --collection subscriptionData.provisi
 ```
 network-function# database flush
 ```
+
+### Network Functions - **UNDER DEVELOPEMENT**
