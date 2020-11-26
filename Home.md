@@ -1,10 +1,12 @@
 # Welcome to Freecli Wiki
 
-Freecli is an interactive cli utility to manage and test free5gc. It provides auto-completion and currently includes the following modules:
+Freecli is an interactive cli utility to manage and test free5gc. It provides auto-completion and a variety of modules
 
-- Subscriber: manage the subscriber of free5gc.
-- 5G gNB: emulate a 5G gNB.
-- QoS: apply DSCP PHB to packets.
+- [Hardware and Software requirements](#hardware-and-software-requirements)
+- [Download and build](#download-and-build)
+- [Configuration of Freecli](#configuration-of-freecli)
+- [Run Freecli](#run-freecli)
+- [Modules documentation](#modules-documentation)
 
 ## Hardware and Software requirements
 
@@ -53,8 +55,11 @@ subscriber# exit
 2020-11-22T00:41:12+01:00 [INFO][Freecli][Freecli] Exiting Module...
 ```
 
-## Module documentations
+## Modules documentation
 
-- [Subscriber Module](https://github.com/Srajdax/free5gc-cli/wiki/Subscriber-Module)
-- [gNB Module](https://github.com/Srajdax/free5gc-cli/wiki/gNB-Module)
-- [QoS Module](https://github.com/Srajdax/free5gc-cli/wiki/QoS-Module)
+Modules are under developement and continious improvements but every command listed into the documentation has been tested, is stable and is safe to use.
+
+- [Subscriber Module - manage the subscriber of free5gc](https://github.com/Srajdax/free5gc-cli/wiki/Subscriber-Module)
+- [gNB Module - emulate a 5G gNB](https://github.com/Srajdax/free5gc-cli/wiki/gNB-Module)
+- [QoS Module - apply DSCP PHB to packets](https://github.com/Srajdax/free5gc-cli/wiki/QoS-Module)
+- [NF Module - manage the CN Network Functions and interact with the database](https://github.com/Srajdax/free5gc-cli/wiki/NF-Module)
