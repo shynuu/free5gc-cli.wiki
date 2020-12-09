@@ -26,7 +26,7 @@ go build -o freecli5G -x freecli.go
 Run it in sudo mode, QoS and gNB modules requires sudo privileges
 
 ```bash
-sudo ./freecli
+sudo ./freecli5G
 ```
 
 ## Configuration of Freecli
@@ -38,7 +38,7 @@ Freecli uses free5gc lib under the hood with some modifications. Each freecli mo
 Each module is independent in freecli, at launch you can load the module by typing their name, e.g. to load the subscriber module and access all its functionalities:
 
 ```bash
-./freecli
+sudo ./freecli5G
 
 # Load the module
 freecli> subscriber
